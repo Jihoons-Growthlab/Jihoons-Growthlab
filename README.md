@@ -3,7 +3,7 @@
 
   <p>업무에서 발견한 개선점과 새로 배운 것을 직접 만들어 보고 기록하는 공간입니다.</p>
 
-  <a href="https://hoonsgrouthlab.win"><img src="https://img.shields.io/badge/SIWS_라이브_데모-0A66C2?style=flat-square&logo=googlechrome&logoColor=white"/></a>
+  <a href="https://hoonsgrouthlab.win/"><img src="https://img.shields.io/badge/%EC%A7%80%ED%9B%88%EC%9D%B4%EC%9D%98_%EC%84%B1%EC%9E%A5_%EC%97%B0%EA%B5%AC%EC%86%8C-2E7D5B?style=for-the-badge&logo=homeassistant&logoColor=white" alt="성장 연구소 홈페이지"/></a>
 
   <br/><br/>
 
@@ -33,15 +33,15 @@
       <a href="https://github.com/Jihoons-Growthlab/SIWS_Public"><img src="./Image/cards/siws.gif" width="100%" alt="SIWS 블록 탑재 재생"/></a>
       <h3>🚢 SIWS</h3>
       <p>조선소 생산관리 ERP를 직접 만들고, 그 계획 데이터로 Unity 3D 조선소에서 블록 탑재를 재생합니다. 포털 하나에서 생산 관제, 장비 모니터링, 셔틀 길찾기, 로컬 LLM 도우미를 씁니다.</p>
-      <sub>Python · PostgreSQL · Redis · InfluxDB · Unity 6 WebGL · Ollama · MCP</sub>
-      <p><a href="https://github.com/Jihoons-Growthlab/SIWS_Public"><b>GitHub</b></a> · <a href="https://hoonsgrouthlab.win"><b>라이브 데모</b></a></p>
+      <img src="https://skillicons.dev/icons?i=py" height="36" alt="Python" title="Python"/> <img src="https://skillicons.dev/icons?i=fastapi" height="36" alt="FastAPI" title="FastAPI"/> <img src="https://skillicons.dev/icons?i=postgres" height="36" alt="PostgreSQL" title="PostgreSQL"/> <img src="https://skillicons.dev/icons?i=redis" height="36" alt="Redis" title="Redis"/> <img src="./Image/icons/influxdb.svg" height="36" alt="InfluxDB" title="InfluxDB"/> <img src="https://skillicons.dev/icons?i=unity" height="36" alt="Unity" title="Unity"/> <img src="https://skillicons.dev/icons?i=cs" height="36" alt="C#" title="C#"/> <img src="./Image/icons/ollama.svg" height="36" alt="Ollama" title="Ollama"/> <img src="https://skillicons.dev/icons?i=cloudflare" height="36" alt="Cloudflare" title="Cloudflare"/>
+      <p><a href="https://hoonsgrouthlab.win/siws/"><img src="https://img.shields.io/badge/%EC%84%9C%EB%B9%84%EC%8A%A4_%EC%B2%B4%ED%97%98%ED%95%98%EA%B8%B0-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="SIWS 서비스 체험하기"/></a> <a href="https://github.com/Jihoons-Growthlab/SIWS_Public"><img src="https://img.shields.io/badge/%EC%A0%80%EC%9E%A5%EC%86%8C-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub 저장소"/></a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Jihoons-Growthlab/CompanyYachtDice"><img src="./Image/cards/yacht.jpg" width="100%" alt="컴퍼니 요트 다이스 게임 화면"/></a>
       <h3>🎲 CompanyYachtDice</h3>
       <p>엑셀 업무 문서처럼 보이는 화면에서 동료 2–6명이 실시간으로 즐기는 요트 다이스입니다. 주사위·점수·턴은 서버가 판정하고, Unity 클라이언트 확장을 고려해 설계했습니다.</p>
-      <sub>TypeScript · Socket.IO</sub>
-      <p><a href="https://github.com/Jihoons-Growthlab/CompanyYachtDice"><b>GitHub</b></a></p>
+      <img src="https://skillicons.dev/icons?i=ts" height="36" alt="TypeScript" title="TypeScript"/> <img src="https://skillicons.dev/icons?i=vue" height="36" alt="Vue" title="Vue"/> <img src="https://skillicons.dev/icons?i=nodejs" height="36" alt="Node.js" title="Node.js"/> <img src="./Image/icons/socketio.svg" height="36" alt="Socket.IO" title="Socket.IO"/> <img src="https://skillicons.dev/icons?i=postgres" height="36" alt="PostgreSQL" title="PostgreSQL"/> <img src="https://skillicons.dev/icons?i=redis" height="36" alt="Redis" title="Redis"/> <img src="https://skillicons.dev/icons?i=prisma" height="36" alt="Prisma" title="Prisma"/> <img src="https://skillicons.dev/icons?i=docker" height="36" alt="Docker" title="Docker"/>
+      <p><a href="https://github.com/Jihoons-Growthlab/CompanyYachtDice"><img src="https://img.shields.io/badge/%EC%A0%80%EC%9E%A5%EC%86%8C-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub 저장소"/></a></p>
     </td>
   </tr>
 </table>
@@ -54,15 +54,15 @@
       <a href="https://github.com/Jihoons-Growthlab/shipyard-claude"><img src="./Image/cards/tokenopt.jpg" width="100%" alt="Shipyard Token Optimization"/></a>
       <h3>🤖 Shipyard Token Optimization</h3>
       <p>같은 명세로 조선소 관리 시스템을 세 번 구현하며 Claude Code 작업 방식을 개선했습니다. Ver2 → Ver3에서 총 토큰 <b>−70.5%</b>, API 호출 <b>−66.7%</b>.</p>
-      <sub>Claude Code · FastAPI · Vue 3 · Unity</sub>
-      <p><a href="https://github.com/Jihoons-Growthlab/shipyard-claude"><b>개요</b></a> · <a href="https://github.com/Jihoons-Growthlab/shipyard-TokenOptimization">Ver1</a> · <a href="https://github.com/Jihoons-Growthlab/shipyard-TokenOptimization-ver2">Ver2</a> · <a href="https://github.com/Jihoons-Growthlab/shipyard-TokenOptimization-ver3">Ver3</a></p>
+      <img src="./Image/icons/claude.svg" height="36" alt="Claude Code" title="Claude Code"/> <img src="https://skillicons.dev/icons?i=py" height="36" alt="Python" title="Python"/> <img src="https://skillicons.dev/icons?i=fastapi" height="36" alt="FastAPI" title="FastAPI"/> <img src="https://skillicons.dev/icons?i=vue" height="36" alt="Vue" title="Vue"/> <img src="https://skillicons.dev/icons?i=unity" height="36" alt="Unity" title="Unity"/>
+      <p><a href="https://github.com/Jihoons-Growthlab/shipyard-claude"><img src="https://img.shields.io/badge/%EA%B0%9C%EC%9A%94-181717?style=for-the-badge&logo=github&logoColor=white" alt="개요 저장소"/></a> <a href="https://github.com/Jihoons-Growthlab/shipyard-TokenOptimization"><img src="https://img.shields.io/badge/Ver1-444C56?style=for-the-badge" alt="Ver1 저장소"/></a> <a href="https://github.com/Jihoons-Growthlab/shipyard-TokenOptimization-ver2"><img src="https://img.shields.io/badge/Ver2-444C56?style=for-the-badge" alt="Ver2 저장소"/></a> <a href="https://github.com/Jihoons-Growthlab/shipyard-TokenOptimization-ver3"><img src="https://img.shields.io/badge/Ver3-444C56?style=for-the-badge" alt="Ver3 저장소"/></a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Jihoons-Growthlab/ShipYard-Final"><img src="./Image/cards/swp.jpg" width="100%" alt="SWP Shipyard 대시보드"/></a>
       <h3>⚓ SWP Shipyard</h3>
       <p>명세와 참고 화면만 주고 Claude Code가 6개 세션, 30개 작업으로 처음부터 구현한 조선소 통합관리 시스템입니다. 호선·공정·도면·결재와 3D 조선소, MCP 챗봇을 포함합니다.</p>
-      <sub>FastAPI · Vue 3 · Unity 6 WebGL · Ollama · MCP</sub>
-      <p><a href="https://github.com/Jihoons-Growthlab/ShipYard-Final"><b>GitHub</b></a></p>
+      <img src="./Image/icons/claude.svg" height="36" alt="Claude Code" title="Claude Code"/> <img src="https://skillicons.dev/icons?i=py" height="36" alt="Python" title="Python"/> <img src="https://skillicons.dev/icons?i=fastapi" height="36" alt="FastAPI" title="FastAPI"/> <img src="https://skillicons.dev/icons?i=vue" height="36" alt="Vue" title="Vue"/> <img src="https://skillicons.dev/icons?i=sqlite" height="36" alt="SQLite" title="SQLite"/> <img src="https://skillicons.dev/icons?i=unity" height="36" alt="Unity" title="Unity"/> <img src="./Image/icons/ollama.svg" height="36" alt="Ollama" title="Ollama"/>
+      <p><a href="https://github.com/Jihoons-Growthlab/ShipYard-Final"><img src="https://img.shields.io/badge/%EC%A0%80%EC%9E%A5%EC%86%8C-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub 저장소"/></a></p>
     </td>
   </tr>
   <tr>
@@ -70,15 +70,15 @@
       <a href="https://github.com/Jihoons-Growthlab/Time-Series-Lab"><img src="./Image/cards/tslab.jpg" width="100%" alt="InfluxDB 적재 모니터링"/></a>
       <h3>⏰ Time-Series-Lab</h3>
       <p>같은 데이터를 InfluxDB와 RDBMS에 적재해 조회 성능을 비교하고, 데이터 특성과 구조에 맞는 DB 선택 기준을 정리한 학습 프로젝트입니다.</p>
-      <sub>InfluxDB · RDBMS · 5주</sub>
-      <p><a href="https://github.com/Jihoons-Growthlab/Time-Series-Lab"><b>GitHub</b></a></p>
+      <img src="./Image/icons/influxdb.svg" height="36" alt="InfluxDB" title="InfluxDB"/> <img src="https://skillicons.dev/icons?i=py" height="36" alt="Python" title="Python"/><br/><sub>2026.01 – 02 · 5주</sub>
+      <p><a href="https://github.com/Jihoons-Growthlab/Time-Series-Lab"><img src="https://img.shields.io/badge/%EC%A0%80%EC%9E%A5%EC%86%8C-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub 저장소"/></a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Jihoons-Growthlab/AutoForge"><img src="./Image/cards/autoforge.jpg" width="100%" alt="AutoForge 기획"/></a>
       <h3>🛠️ AutoForge</h3>
       <p>기존 CI/CD 도구를 쓰기 어려운 폐쇄망 제조 환경을 위한 DLL 배포 자동화 기획입니다. 배포 이력, 서버 상태 수집, 권한 관리를 설계했습니다. (기획 단계)</p>
-      <sub>기획 · ERD</sub>
-      <p><a href="https://github.com/Jihoons-Growthlab/AutoForge"><b>GitHub</b></a></p>
+      <img src="https://skillicons.dev/icons?i=windows" height="36" alt="Windows" title="Windows"/><br/><sub>기획 · ERD 설계</sub>
+      <p><a href="https://github.com/Jihoons-Growthlab/AutoForge"><img src="https://img.shields.io/badge/%EC%A0%80%EC%9E%A5%EC%86%8C-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub 저장소"/></a></p>
     </td>
   </tr>
 </table>
@@ -91,22 +91,22 @@
       <a href="https://github.com/Jihoons-Growthlab/InSiteInSSAFY"><img src="./Image/cards/insite.jpg" width="100%" alt="InSite"/></a>
       <h3>🏙️ InSite</h3>
       <p>공공 데이터와 상권 분석 모델로 예비 창업자에게 입지 추천·비교를 제공하는 플랫폼</p>
-      <sub>5인 · 7주 · TypeScript</sub>
-      <p><a href="https://github.com/Jihoons-Growthlab/InSiteInSSAFY"><b>GitHub</b></a></p>
+      <img src="https://skillicons.dev/icons?i=ts" height="30" alt="TypeScript" title="TypeScript"/> <img src="https://skillicons.dev/icons?i=nextjs" height="30" alt="Next.js" title="Next.js"/> <img src="https://skillicons.dev/icons?i=spring" height="30" alt="Spring" title="Spring"/> <img src="https://skillicons.dev/icons?i=mysql" height="30" alt="MySQL" title="MySQL"/> <img src="https://skillicons.dev/icons?i=redis" height="30" alt="Redis" title="Redis"/> <img src="https://skillicons.dev/icons?i=docker" height="30" alt="Docker" title="Docker"/><br/><sub>5인 · 7주</sub>
+      <p><a href="https://github.com/Jihoons-Growthlab/InSiteInSSAFY"><img src="https://img.shields.io/badge/%EC%A0%80%EC%9E%A5%EC%86%8C-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub 저장소"/></a></p>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/Jihoons-Growthlab/DemolitionKingInSSAFY"><img src="./Image/cards/demolition.jpg" width="100%" alt="Demolition King"/></a>
       <h3>🥊 Demolition King</h3>
       <p>실제 복싱 동작을 모션 인식해 건물을 부수는 레트로 멀티플레이 게임</p>
-      <sub>7주 · React · Spring · MediaPipe · OpenVidu</sub>
-      <p><a href="https://github.com/Jihoons-Growthlab/DemolitionKingInSSAFY"><b>GitHub</b></a></p>
+      <img src="https://skillicons.dev/icons?i=js" height="30" alt="JavaScript" title="JavaScript"/> <img src="https://skillicons.dev/icons?i=react" height="30" alt="React" title="React"/> <img src="https://skillicons.dev/icons?i=spring" height="30" alt="Spring" title="Spring"/> <img src="https://skillicons.dev/icons?i=mysql" height="30" alt="MySQL" title="MySQL"/> <img src="https://skillicons.dev/icons?i=docker" height="30" alt="Docker" title="Docker"/><br/><sub>7주 · MediaPipe · OpenVidu</sub>
+      <p><a href="https://github.com/Jihoons-Growthlab/DemolitionKingInSSAFY"><img src="https://img.shields.io/badge/%EC%A0%80%EC%9E%A5%EC%86%8C-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub 저장소"/></a></p>
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/Jihoons-Growthlab/GipptInSSAFY"><img src="./Image/cards/zippt.jpg" width="100%" alt="Zippt"/></a>
       <h3>🏠 Zippt</h3>
       <p>지도에서 실거래·리뷰·상권을 보고 AI 요약과 유사 단지 추천을 받는 부동산 서비스</p>
-      <sub>7일 · Vue · Spring · 벡터 검색</sub>
-      <p><a href="https://github.com/Jihoons-Growthlab/GipptInSSAFY"><b>GitHub</b></a></p>
+      <img src="https://skillicons.dev/icons?i=vue" height="30" alt="Vue" title="Vue"/> <img src="https://skillicons.dev/icons?i=spring" height="30" alt="Spring" title="Spring"/> <img src="https://skillicons.dev/icons?i=mysql" height="30" alt="MySQL" title="MySQL"/><br/><sub>7일 · 벡터 검색 추천</sub>
+      <p><a href="https://github.com/Jihoons-Growthlab/GipptInSSAFY"><img src="https://img.shields.io/badge/%EC%A0%80%EC%9E%A5%EC%86%8C-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub 저장소"/></a></p>
     </td>
   </tr>
 </table>
