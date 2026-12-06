@@ -4,7 +4,10 @@
   <p>업무에서 발견한 개선점과 새로 배운 것을 직접 만들어 보고 기록하는 공간입니다.</p>
 
   <a href="https://hoonsgrouthlab.win"><img src="https://img.shields.io/badge/SIWS_라이브_데모-0A66C2?style=flat-square&logo=googlechrome&logoColor=white"/></a>
-  <a href="https://solved.ac/wlgns9807/"><img src="http://mazassumnida.wtf/api/v2/generate_badge?boj=wlgns9807" height="20"/></a>
+
+  <br/><br/>
+
+  <a href="https://solved.ac/wlgns9807/"><img src="http://mazassumnida.wtf/api/v2/generate_badge?boj=wlgns9807" alt="solved.ac 티어"/></a>
 </div>
 
 <br/>
