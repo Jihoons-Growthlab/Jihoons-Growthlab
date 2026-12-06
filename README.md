@@ -27,7 +27,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Jihoons-Growthlab/SIWS_Public"><img src="https://raw.githubusercontent.com/Jihoons-Growthlab/SIWS_Public/main/docs/media/twin/walk-worker-polish.gif" width="100%" alt="SIWS 디지털 트윈"/></a>
+      <a href="https://github.com/Jihoons-Growthlab/SIWS_Public"><img src="./Image/siws-erection-playback.gif" width="100%" alt="SIWS 블록 탑재 재생"/></a>
       <h3>🚢 SIWS</h3>
       <p>조선소 생산관리 ERP를 직접 만들고, 그 계획 데이터로 Unity 3D 조선소에서 블록 탑재를 재생합니다. 포털 하나에서 생산 관제, 장비 모니터링, 셔틀 길찾기, 로컬 LLM 도우미를 씁니다.</p>
       <sub>Python · PostgreSQL · Redis · InfluxDB · Unity 6 WebGL · Ollama · MCP</sub>
